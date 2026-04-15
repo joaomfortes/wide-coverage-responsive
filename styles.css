@@ -1,0 +1,90 @@
+* {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    margin-top: 47px;
+    margin-left: 42px;
+}
+
+.link-header {
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 21px;
+    text-align: center;
+    letter-spacing: 0.88px;
+    color: #17233D;
+    cursor: pointer;
+    margin-right: 32px;
+    transition: color 0.3s ease;
+}
+
+.link-header:hover {
+    color: #6FBF44;
+}
+
+.button-header {
+    width: 124px;
+    height: 51px;
+    background-color: #6FBF44;
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: 500;
+    border-radius: 7px;
+    border: 1px solid #4CB538;
+    cursor: pointer;
+    line-height: 24px;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease;
+}
+
+.button-header:hover {
+    background-color: #5da838;
+}
+
+img {
+    margin-top: 130px;
+    margin-left: 121px;
+    display: inline-block;
+}
+
+section {
+    display: inline-block;
+    margin-left: 93px;
+    width: 493px;
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 62px;
+    letter-spacing: 0.6px;
+    color: #161A49;
+    line-height: 82px;
+}
+
+p {
+    font-weight: 400;
+    font-size: 23px;
+    letter-spacing: 0.5px;
+    line-height: 33px;
+    color: #4B505A;
+    margin-top: 47px;
+    margin-bottom: 55px;
+}
+
+.link-section {
+    font-weight: 500;
+    font-size: 20px;
+    letter-spacing: 1px;
+    color: #6FBF44;
+    cursor: pointer;
+    line-height: 27px;
+    transition: opacity 0.3s ease;
+}
+
+.link-section:hover {
+    opacity: 0.8;
+}
