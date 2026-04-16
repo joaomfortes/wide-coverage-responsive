@@ -88,3 +88,45 @@ p {
 .link-section:hover {
     opacity: 0.8;
 }
+
+@media screen and (max-width: 768px) {
+    section {
+        width: 100%;
+        height: 50%;
+        padding: 0;
+        margin: 0;
+        display: block;
+        text-align: center;
+    }
+
+    img {
+        width: 100%;
+        height: 40%;
+        padding: 0;
+        margin: 0;
+        display: block;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    header {
+        padding: 0;
+        margin: 0;
+    }
+
+    .button-header {
+        margin-top: 20px;
+        width: auto;
+        height: auto;
+        font-size: 17px;
+    }
+
+    .link-header {
+        margin-right: 10px;
+    }
+
+    h1 {
+        font-size: 50px;
+        line-height: 66px;
+    }
+}
